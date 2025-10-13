@@ -26,12 +26,12 @@ const Footer = () => {
     ]
   };
 
-  const socialLinks = [
-    { icon: Facebook, href: "#", label: "Facebook" },
-    { icon: Twitter, href: "#", label: "Twitter" },
-    { icon: Linkedin, href: "#", label: "LinkedIn" },
-    { icon: Instagram, href: "#", label: "Instagram" }
-  ];
+  // const socialLinks = [
+  //   { icon: Facebook, href: "#", label: "Facebook" },
+  //   { icon: Twitter, href: "#", label: "Twitter" },
+  //   { icon: Linkedin, href: "#", label: "LinkedIn" },
+  //   { icon: Instagram, href: "#", label: "Instagram" }
+  // ];
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -148,24 +148,7 @@ const Footer = () => {
           
           <motion.div variants={itemVariants}>
             <h4 className="text-lg font-bold text-white mb-6">Connect</h4>
-            <div className="flex space-x-4 mb-6">
-              {socialLinks.map((social) => {
-                const IconComponent = social.icon;
-                return (
-                  <motion.a
-                    key={social.label}
-                    href={social.href}
-                    className="w-10 h-10 bg-gray-800 border border-gray-700 rounded-lg flex items-center justify-center text-gray-400 hover:text-white hover:bg-gray-700 transition duration-300"
-                    whileHover={{ scale: 1.1 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <IconComponent className="w-5 h-5" />
-                    <span className="sr-only">{social.label}</span>
-                  </motion.a>
-                );
-              })}
-            </div>
-            <p className="text-gray-400 text-sm">hello@techflow.com</p>
+            <p className="text-gray-400 text-sm">traceflowtech@gmail.com</p>
           </motion.div>
         </motion.div>
         

@@ -18,21 +18,21 @@ const ContactPage = () => {
     {
       icon: MapPin,
       title: "Visit Our Office",
-      details: ["123 Tech Street", "Innovation District", "San Francisco, CA 94105"],
+      details: ["HiLITE Business Park", "State Highway 28, Palazhi, Pantheeramkavu", "Kozhikode, Kerala 673014"],
       color: "from-blue-500 to-blue-600",
       description: "Drop by for a coffee and chat about your project"
     },
     {
       icon: Phone,
       title: "Call Us",
-      details: ["+1 (555) 123-4567", "Monday - Friday", "9:00 AM - 6:00 PM PST"],
+      details: ["+91 7736409657", "Monday - Friday", "9:00 AM - 6:00 PM IST"],
       color: "from-green-500 to-green-600",
       description: "Speak directly with our team of experts"
     },
     {
       icon: Mail,
       title: "Email Us",
-      details: ["hello@techflow.com", "We respond within", "24 hours"],
+      details: ["traceflowtech@gmail.com", "We respond within", "24 hours"],
       color: "from-purple-500 to-purple-600",
       description: "Send us your project details and requirements"
     }
